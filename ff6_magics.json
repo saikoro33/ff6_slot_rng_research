@@ -1,0 +1,5543 @@
+[
+    {
+        "ff6_rom_address": "0x46ac0",
+        "index": 0,
+        "index_hex": "0x0",
+        "name": "ファイア",
+        "scope": 97,
+        "element": [
+            "炎"
+        ],
+        "attack_type": [
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 4,
+        "effect_point": 21,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46ace",
+        "index": 1,
+        "index_hex": "0x1",
+        "name": "ブリザド",
+        "scope": 97,
+        "element": [
+            "氷"
+        ],
+        "attack_type": [
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 5,
+        "effect_point": 22,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46adc",
+        "index": 2,
+        "index_hex": "0x2",
+        "name": "サンダー",
+        "scope": 97,
+        "element": [
+            "雷"
+        ],
+        "attack_type": [
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 6,
+        "effect_point": 20,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46aea",
+        "index": 3,
+        "index_hex": "0x3",
+        "name": "ポイズン",
+        "scope": 65,
+        "element": [
+            "毒"
+        ],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 3,
+        "effect_point": 25,
+        "message": 0,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": [
+            "毒"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46af8",
+        "index": 4,
+        "index_hex": "0x4",
+        "name": "ドレイン",
+        "scope": 65,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット",
+            "不明2"
+        ],
+        "mp": 15,
+        "effect_point": 38,
+        "message": 0,
+        "accuracy": 120,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46b06",
+        "index": 5,
+        "index_hex": "0x5",
+        "name": "ファイラ",
+        "scope": 97,
+        "element": [
+            "炎"
+        ],
+        "attack_type": [
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 60,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46b14",
+        "index": 6,
+        "index_hex": "0x6",
+        "name": "ブリザラ",
+        "scope": 97,
+        "element": [
+            "氷"
+        ],
+        "attack_type": [
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 21,
+        "effect_point": 62,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46b22",
+        "index": 7,
+        "index_hex": "0x7",
+        "name": "サンダラ",
+        "scope": 97,
+        "element": [
+            "雷"
+        ],
+        "attack_type": [
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 22,
+        "effect_point": 61,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46b30",
+        "index": 8,
+        "index_hex": "0x8",
+        "name": "バイオ",
+        "scope": 97,
+        "element": [
+            "毒"
+        ],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 26,
+        "effect_point": 53,
+        "message": 0,
+        "accuracy": 120,
+        "special": 255,
+        "status_effect": [
+            "毒"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46b3e",
+        "index": 9,
+        "index_hex": "0x9",
+        "name": "ファイガ",
+        "scope": 97,
+        "element": [
+            "炎"
+        ],
+        "attack_type": [
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 51,
+        "effect_point": 121,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46b4c",
+        "index": 10,
+        "index_hex": "0xa",
+        "name": "ブリザガ",
+        "scope": 97,
+        "element": [
+            "氷"
+        ],
+        "attack_type": [
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 52,
+        "effect_point": 122,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46b5a",
+        "index": 11,
+        "index_hex": "0xb",
+        "name": "サンダガ",
+        "scope": 97,
+        "element": [
+            "雷"
+        ],
+        "attack_type": [
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 53,
+        "effect_point": 120,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46b68",
+        "index": 12,
+        "index_hex": "0xc",
+        "name": "ブレイク",
+        "scope": 65,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット",
+            "不明3"
+        ],
+        "mp": 25,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 120,
+        "special": 255,
+        "status_effect": [
+            "石化"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46b76",
+        "index": 13,
+        "index_hex": "0xd",
+        "name": "デス",
+        "scope": 65,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット",
+            "不明3"
+        ],
+        "mp": 35,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 95,
+        "special": 53,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46b84",
+        "index": 14,
+        "index_hex": "0xe",
+        "name": "ホーリー",
+        "scope": 65,
+        "element": [
+            "聖"
+        ],
+        "attack_type": [
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 40,
+        "effect_point": 108,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46b92",
+        "index": 15,
+        "index_hex": "0xf",
+        "name": "フレア",
+        "scope": 65,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 45,
+        "effect_point": 60,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46ba0",
+        "index": 16,
+        "index_hex": "0x10",
+        "name": "グラビデ",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "不明1",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット",
+            "不明3",
+            "割合ダメージ"
+        ],
+        "mp": 33,
+        "effect_point": 8,
+        "message": 0,
+        "accuracy": 120,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46bae",
+        "index": 17,
+        "index_hex": "0x11",
+        "name": "グラビガ",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "不明1",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット",
+            "不明3",
+            "割合ダメージ"
+        ],
+        "mp": 48,
+        "effect_point": 12,
+        "message": 0,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46bbc",
+        "index": 18,
+        "index_hex": "0x12",
+        "name": "デジョン",
+        "scope": 106,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット",
+            "不明3"
+        ],
+        "mp": 53,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 85,
+        "special": 35,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46bca",
+        "index": 19,
+        "index_hex": "0x13",
+        "name": "メテオ",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "不明1",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 62,
+        "effect_point": 36,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46bd8",
+        "index": 20,
+        "index_hex": "0x14",
+        "name": "アルテマ",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 80,
+        "effect_point": 150,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46be6",
+        "index": 21,
+        "index_hex": "0x15",
+        "name": "クエイク",
+        "scope": 4,
+        "element": [
+            "地"
+        ],
+        "attack_type": [
+            "ランダムターゲット",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 50,
+        "effect_point": 111,
+        "message": 0,
+        "accuracy": 150,
+        "special": 37,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46bf4",
+        "index": 22,
+        "index_hex": "0x16",
+        "name": "トルネド",
+        "scope": 4,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "ランダムターゲット",
+            "不明1",
+            "リフレク反射不可",
+            "不明3",
+            "割合ダメージ"
+        ],
+        "mp": 75,
+        "effect_point": 15,
+        "message": 0,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46c02",
+        "index": 23,
+        "index_hex": "0x17",
+        "name": "メルトン",
+        "scope": 4,
+        "element": [
+            "炎",
+            "風"
+        ],
+        "attack_type": [
+            "ランダムターゲット",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 85,
+        "effect_point": 138,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46c10",
+        "index": 24,
+        "index_hex": "0x18",
+        "name": "ライブラ",
+        "scope": 65,
+        "element": [],
+        "attack_type": [
+            "魔封剣吸収可"
+        ],
+        "mp": 3,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 222,
+        "special": 16,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46c1e",
+        "index": 25,
+        "index_hex": "0x19",
+        "name": "スロウ",
+        "scope": 65,
+        "element": [],
+        "attack_type": [
+            "魔封剣吸収可"
+        ],
+        "mp": 5,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 120,
+        "special": 255,
+        "status_effect": [
+            "スロウ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46c2c",
+        "index": 26,
+        "index_hex": "0x1a",
+        "name": "ラスピル",
+        "scope": 65,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット",
+            "MPダメージ"
+        ],
+        "mp": 12,
+        "effect_point": 10,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46c3a",
+        "index": 27,
+        "index_hex": "0x1b",
+        "name": "サイレス",
+        "scope": 65,
+        "element": [],
+        "attack_type": [
+            "魔封剣吸収可"
+        ],
+        "mp": 8,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": [
+            "沈黙"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46c48",
+        "index": 28,
+        "index_hex": "0x1c",
+        "name": "プロテス",
+        "scope": 1,
+        "element": [],
+        "attack_type": [
+            "魔封剣吸収可",
+            "必中"
+        ],
+        "mp": 12,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "プロテス"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46c56",
+        "index": 29,
+        "index_hex": "0x1d",
+        "name": "スリプル",
+        "scope": 65,
+        "element": [],
+        "attack_type": [
+            "魔封剣吸収可"
+        ],
+        "mp": 5,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 111,
+        "special": 255,
+        "status_effect": [
+            "睡眠"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46c64",
+        "index": 30,
+        "index_hex": "0x1e",
+        "name": "コンフュ",
+        "scope": 65,
+        "element": [],
+        "attack_type": [
+            "魔封剣吸収可"
+        ],
+        "mp": 8,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 94,
+        "special": 255,
+        "status_effect": [
+            "混乱"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46c72",
+        "index": 31,
+        "index_hex": "0x1f",
+        "name": "ヘイスト",
+        "scope": 1,
+        "element": [],
+        "attack_type": [
+            "魔封剣吸収可",
+            "必中"
+        ],
+        "mp": 10,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "ヘイスト"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46c80",
+        "index": 32,
+        "index_hex": "0x20",
+        "name": "ストップ",
+        "scope": 65,
+        "element": [],
+        "attack_type": [
+            "魔封剣吸収可"
+        ],
+        "mp": 10,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": [
+            "ストップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46c8e",
+        "index": 33,
+        "index_hex": "0x21",
+        "name": "バーサク",
+        "scope": 1,
+        "element": [],
+        "attack_type": [
+            "魔封剣吸収可"
+        ],
+        "mp": 16,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": [
+            "バーサク"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46c9c",
+        "index": 34,
+        "index_hex": "0x22",
+        "name": "レビテト",
+        "scope": 33,
+        "element": [],
+        "attack_type": [
+            "通常時使用可",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "必中"
+        ],
+        "mp": 17,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46caa",
+        "index": 35,
+        "index_hex": "0x23",
+        "name": "カッパー",
+        "scope": 65,
+        "element": [],
+        "attack_type": [
+            "通常時使用可",
+            "魔封剣吸収可",
+            "状態変化反転"
+        ],
+        "mp": 10,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": [
+            "カッパ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46cb8",
+        "index": 36,
+        "index_hex": "0x24",
+        "name": "リフレク",
+        "scope": 1,
+        "element": [],
+        "attack_type": [
+            "魔封剣吸収可",
+            "必中"
+        ],
+        "mp": 22,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "リフレク"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46cc6",
+        "index": 37,
+        "index_hex": "0x25",
+        "name": "シェル",
+        "scope": 1,
+        "element": [],
+        "attack_type": [
+            "魔封剣吸収可",
+            "必中"
+        ],
+        "mp": 15,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "シェル"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46cd4",
+        "index": 38,
+        "index_hex": "0x26",
+        "name": "バニシュ",
+        "scope": 1,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "状態変化反転",
+            "必中"
+        ],
+        "mp": 18,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "透明"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46ce2",
+        "index": 39,
+        "index_hex": "0x27",
+        "name": "ヘイスガ",
+        "scope": 41,
+        "element": [],
+        "attack_type": [
+            "魔封剣吸収可",
+            "必中"
+        ],
+        "mp": 38,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "ヘイスト"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46cf0",
+        "index": 40,
+        "index_hex": "0x28",
+        "name": "スロウガ",
+        "scope": 105,
+        "element": [],
+        "attack_type": [
+            "魔封剣吸収可"
+        ],
+        "mp": 26,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": [
+            "スロウ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46cfe",
+        "index": 41,
+        "index_hex": "0x29",
+        "name": "アスピル",
+        "scope": 65,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット",
+            "MPダメージ",
+            "不明2"
+        ],
+        "mp": 1,
+        "effect_point": 26,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46d0c",
+        "index": 42,
+        "index_hex": "0x2a",
+        "name": "テレポ",
+        "scope": 0,
+        "element": [],
+        "attack_type": [
+            "ランダムターゲット",
+            "通常時使用可",
+            "リフレク反射不可",
+            "時空魔法",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 24,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46d1a",
+        "index": 43,
+        "index_hex": "0x2b",
+        "name": "クイック",
+        "scope": 2,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "時空魔法",
+            "必中"
+        ],
+        "mp": 99,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 67,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46d28",
+        "index": 44,
+        "index_hex": "0x2c",
+        "name": "デスペル",
+        "scope": 65,
+        "element": [],
+        "attack_type": [
+            "通常時使用可",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "状態変化解除",
+            "必中"
+        ],
+        "mp": 25,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "透明",
+            "分身",
+            "バーサク",
+            "リジェネ",
+            "スロウ",
+            "ヘイスト",
+            "ストップ",
+            "シェル",
+            "プロテス",
+            "リフレク",
+            "リレイズ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46d36",
+        "index": 45,
+        "index_hex": "0x2d",
+        "name": "ケアル",
+        "scope": 33,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "防御力・魔法防御力を無視",
+            "通常時使用可",
+            "魔封剣吸収可",
+            "未使用1?",
+            "必中"
+        ],
+        "mp": 5,
+        "effect_point": 10,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46d44",
+        "index": 46,
+        "index_hex": "0x2e",
+        "name": "ケアルラ",
+        "scope": 33,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "防御力・魔法防御力を無視",
+            "通常時使用可",
+            "魔封剣吸収可",
+            "未使用1?",
+            "必中"
+        ],
+        "mp": 25,
+        "effect_point": 28,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46d52",
+        "index": 47,
+        "index_hex": "0x2f",
+        "name": "ケアルガ",
+        "scope": 33,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "防御力・魔法防御力を無視",
+            "通常時使用可",
+            "魔封剣吸収可",
+            "未使用1?",
+            "必中"
+        ],
+        "mp": 40,
+        "effect_point": 66,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46d60",
+        "index": 48,
+        "index_hex": "0x30",
+        "name": "レイズ",
+        "scope": 1,
+        "element": [],
+        "attack_type": [
+            "戦闘不能時に効果",
+            "通常回復アンデッドダメージ",
+            "防御力・魔法防御力を無視",
+            "通常時使用可",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "未使用1?",
+            "状態変化解除",
+            "必中",
+            "割合ダメージ"
+        ],
+        "mp": 30,
+        "effect_point": 2,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46d6e",
+        "index": 49,
+        "index_hex": "0x31",
+        "name": "アレイズ",
+        "scope": 1,
+        "element": [],
+        "attack_type": [
+            "戦闘不能時に効果",
+            "通常回復アンデッドダメージ",
+            "防御力・魔法防御力を無視",
+            "通常時使用可",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "未使用1?",
+            "状態変化解除",
+            "必中",
+            "割合ダメージ"
+        ],
+        "mp": 60,
+        "effect_point": 16,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46d7c",
+        "index": 50,
+        "index_hex": "0x32",
+        "name": "ポイゾナ",
+        "scope": 3,
+        "element": [],
+        "attack_type": [
+            "通常時使用可",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "状態変化解除",
+            "必中"
+        ],
+        "mp": 3,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "毒",
+            "スリップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46d8a",
+        "index": 51,
+        "index_hex": "0x33",
+        "name": "エスナ",
+        "scope": 3,
+        "element": [],
+        "attack_type": [
+            "通常時使用可",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "状態変化解除",
+            "必中"
+        ],
+        "mp": 15,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "暗闇",
+            "毒",
+            "石化",
+            "沈黙",
+            "混乱",
+            "スリップ",
+            "睡眠",
+            "スロウ",
+            "ストップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46d98",
+        "index": 52,
+        "index_hex": "0x34",
+        "name": "リジェネ",
+        "scope": 3,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "魔封剣吸収可",
+            "必中"
+        ],
+        "mp": 10,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "リジェネ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46da6",
+        "index": 53,
+        "index_hex": "0x35",
+        "name": "リレイズ",
+        "scope": 3,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "必中"
+        ],
+        "mp": 50,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "リレイズ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46db4",
+        "index": 54,
+        "index_hex": "0x36",
+        "name": "ラムウ",
+        "scope": 110,
+        "element": [
+            "雷"
+        ],
+        "attack_type": [
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 25,
+        "effect_point": 50,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46dc2",
+        "index": 55,
+        "index_hex": "0x37",
+        "name": "イフリート",
+        "scope": 110,
+        "element": [
+            "炎"
+        ],
+        "attack_type": [
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 26,
+        "effect_point": 51,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46dd0",
+        "index": 56,
+        "index_hex": "0x38",
+        "name": "シヴァ",
+        "scope": 110,
+        "element": [
+            "氷"
+        ],
+        "attack_type": [
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 27,
+        "effect_point": 52,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46dde",
+        "index": 57,
+        "index_hex": "0x39",
+        "name": "セイレーン",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "別のデータからＭＰ消費",
+            "リフレク反射不可"
+        ],
+        "mp": 16,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 136,
+        "special": 255,
+        "status_effect": [
+            "沈黙"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46dec",
+        "index": 58,
+        "index_hex": "0x3a",
+        "name": "ミドガルズオルム",
+        "scope": 110,
+        "element": [
+            "地"
+        ],
+        "attack_type": [
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 40,
+        "effect_point": 93,
+        "message": 0,
+        "accuracy": 150,
+        "special": 37,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46dfa",
+        "index": 59,
+        "index_hex": "0x3b",
+        "name": "カトブレパス",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "不明3"
+        ],
+        "mp": 45,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 96,
+        "special": 255,
+        "status_effect": [
+            "石化"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46e08",
+        "index": 60,
+        "index_hex": "0x3c",
+        "name": "マディン",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 44,
+        "effect_point": 55,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46e16",
+        "index": 61,
+        "index_hex": "0x3d",
+        "name": "ビスマルク",
+        "scope": 110,
+        "element": [
+            "水"
+        ],
+        "attack_type": [
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 50,
+        "effect_point": 58,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46e24",
+        "index": 62,
+        "index_hex": "0x3e",
+        "name": "ケット・シー",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "別のデータからＭＰ消費",
+            "リフレク反射不可"
+        ],
+        "mp": 28,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 128,
+        "special": 255,
+        "status_effect": [
+            "混乱"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46e32",
+        "index": 63,
+        "index_hex": "0x3f",
+        "name": "ケーツハリー",
+        "scope": 46,
+        "element": [],
+        "attack_type": [
+            "ランダムターゲット",
+            "防御力・魔法防御力を無視",
+            "不明1",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 61,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 19,
+        "status_effect": [
+            "離脱"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46e40",
+        "index": 64,
+        "index_hex": "0x40",
+        "name": "ヴァリガルマンダ",
+        "scope": 110,
+        "element": [
+            "炎",
+            "氷",
+            "雷"
+        ],
+        "attack_type": [
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 68,
+        "effect_point": 110,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46e4e",
+        "index": 65,
+        "index_hex": "0x41",
+        "name": "オーディン",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "不明3"
+        ],
+        "mp": 70,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 110,
+        "special": 35,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46e5c",
+        "index": 66,
+        "index_hex": "0x42",
+        "name": "ライディーン",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "不明3"
+        ],
+        "mp": 80,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 140,
+        "special": 35,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46e6a",
+        "index": 67,
+        "index_hex": "0x43",
+        "name": "バハムート",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 86,
+        "effect_point": 92,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46e78",
+        "index": 68,
+        "index_hex": "0x44",
+        "name": "アレクサンダー",
+        "scope": 110,
+        "element": [
+            "聖"
+        ],
+        "attack_type": [
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 90,
+        "effect_point": 114,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46e86",
+        "index": 69,
+        "index_hex": "0x45",
+        "name": "ジハード",
+        "scope": 4,
+        "element": [],
+        "attack_type": [
+            "不明1",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 96,
+        "effect_point": 190,
+        "message": 0,
+        "accuracy": 0,
+        "special": 36,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46e94",
+        "index": 70,
+        "index_hex": "0x46",
+        "name": "ラグナロック",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 6,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 18,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46ea2",
+        "index": 71,
+        "index_hex": "0x47",
+        "name": "キリン",
+        "scope": 46,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 18,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "リジェネ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46eb0",
+        "index": 72,
+        "index_hex": "0x48",
+        "name": "ゾーナ・シーカー",
+        "scope": 46,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 30,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "シェル"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46ebe",
+        "index": 73,
+        "index_hex": "0x49",
+        "name": "カーバンクル",
+        "scope": 46,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 36,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "リフレク"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46ecc",
+        "index": 74,
+        "index_hex": "0x4a",
+        "name": "ファントム",
+        "scope": 46,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 38,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "透明"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46eda",
+        "index": 75,
+        "index_hex": "0x4b",
+        "name": "セラフィム",
+        "scope": 46,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "未使用1?",
+            "必中"
+        ],
+        "mp": 40,
+        "effect_point": 18,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46ee8",
+        "index": 76,
+        "index_hex": "0x4c",
+        "name": "ゴーレム",
+        "scope": 46,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 33,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 17,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46ef6",
+        "index": 77,
+        "index_hex": "0x4d",
+        "name": "ユニコーン",
+        "scope": 46,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "状態変化解除",
+            "必中"
+        ],
+        "mp": 30,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "暗闇",
+            "毒",
+            "石化",
+            "沈黙",
+            "混乱",
+            "スリップ",
+            "睡眠",
+            "スロウ",
+            "ストップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46f04",
+        "index": 78,
+        "index_hex": "0x4e",
+        "name": "フェンリル",
+        "scope": 46,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 70,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "分身"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46f12",
+        "index": 79,
+        "index_hex": "0x4f",
+        "name": "ラクシュミ",
+        "scope": 46,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "未使用1?",
+            "必中"
+        ],
+        "mp": 74,
+        "effect_point": 34,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46f20",
+        "index": 80,
+        "index_hex": "0x50",
+        "name": "フェニックス",
+        "scope": 46,
+        "element": [],
+        "attack_type": [
+            "戦闘不能時に効果",
+            "通常回復アンデッドダメージ",
+            "リフレク反射不可",
+            "未使用1?",
+            "状態変化解除",
+            "必中",
+            "割合ダメージ"
+        ],
+        "mp": 110,
+        "effect_point": 4,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46f2e",
+        "index": 81,
+        "index_hex": "0x51",
+        "name": "かとん",
+        "scope": 110,
+        "element": [
+            "炎"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 100,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46f3c",
+        "index": 82,
+        "index_hex": "0x52",
+        "name": "すいとん",
+        "scope": 110,
+        "element": [
+            "水"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 100,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46f4a",
+        "index": 83,
+        "index_hex": "0x53",
+        "name": "らいじん",
+        "scope": 110,
+        "element": [
+            "雷"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 100,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46f58",
+        "index": 84,
+        "index_hex": "0x54",
+        "name": "ふぶき",
+        "scope": 126,
+        "element": [
+            "氷"
+        ],
+        "attack_type": [
+            "ランダムターゲット",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 100,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46f66",
+        "index": 85,
+        "index_hex": "0x55",
+        "name": "ジョーカーデス",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "物理攻撃",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 120,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46f74",
+        "index": 86,
+        "index_hex": "0x56",
+        "name": "必殺剣　空",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 56,
+        "message": 0,
+        "accuracy": 0,
+        "special": 60,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46f82",
+        "index": 87,
+        "index_hex": "0x57",
+        "name": "必殺剣　虎",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "物理攻撃",
+            "即死耐性で無効",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中",
+            "割合ダメージ"
+        ],
+        "mp": 0,
+        "effect_point": 8,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "スリップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46f90",
+        "index": 88,
+        "index_hex": "0x58",
+        "name": "必殺剣　舞",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "物理攻撃",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 72,
+        "message": 0,
+        "accuracy": 0,
+        "special": 50,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46f9e",
+        "index": 89,
+        "index_hex": "0x59",
+        "name": "必殺剣　龍",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "MPダメージ",
+            "不明2",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 49,
+        "message": 0,
+        "accuracy": 0,
+        "special": 54,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46fac",
+        "index": 90,
+        "index_hex": "0x5a",
+        "name": "必殺剣　月",
+        "scope": 122,
+        "element": [],
+        "attack_type": [
+            "ランダムターゲット",
+            "不明1",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 97,
+        "message": 0,
+        "accuracy": 140,
+        "special": 63,
+        "status_effect": [
+            "ストップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46fba",
+        "index": 91,
+        "index_hex": "0x5b",
+        "name": "必殺剣　烈",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "物理攻撃",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 70,
+        "message": 0,
+        "accuracy": 0,
+        "special": 50,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46fc8",
+        "index": 92,
+        "index_hex": "0x5c",
+        "name": "必殺剣　断",
+        "scope": 122,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "ランダムターゲット",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 182,
+        "special": 35,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x46fd6",
+        "index": 93,
+        "index_hex": "0x5d",
+        "name": "ばくれつけん",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "物理攻撃",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 110,
+        "message": 0,
+        "accuracy": 0,
+        "special": 0,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46fe4",
+        "index": 94,
+        "index_hex": "0x5e",
+        "name": "オーラキャノン",
+        "scope": 83,
+        "element": [
+            "聖"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 68,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x46ff2",
+        "index": 95,
+        "index_hex": "0x5f",
+        "name": "メテオストライク",
+        "scope": 126,
+        "element": [],
+        "attack_type": [
+            "物理攻撃",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 180,
+        "message": 0,
+        "accuracy": 0,
+        "special": 48,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47000",
+        "index": 96,
+        "index_hex": "0x60",
+        "name": "ほうおうのまい",
+        "scope": 122,
+        "element": [
+            "炎"
+        ],
+        "attack_type": [
+            "ランダムターゲット",
+            "不明1",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 42,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4700e",
+        "index": 97,
+        "index_hex": "0x61",
+        "name": "チャクラ",
+        "scope": 62,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "ランダムターゲット",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "未使用1?",
+            "状態変化解除",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 1,
+        "message": 0,
+        "accuracy": 0,
+        "special": 21,
+        "status_effect": [
+            "暗闇",
+            "毒",
+            "沈黙",
+            "スリップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4701c",
+        "index": 98,
+        "index_hex": "0x62",
+        "name": "しんくうは",
+        "scope": 122,
+        "element": [
+            "風"
+        ],
+        "attack_type": [
+            "ランダムターゲット",
+            "不明1",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 78,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4702a",
+        "index": 99,
+        "index_hex": "0x63",
+        "name": "スパイラルソウル",
+        "scope": 62,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "ランダムターゲット",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "未使用1?",
+            "状態変化解除",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 200,
+        "message": 0,
+        "accuracy": 0,
+        "special": 22,
+        "status_effect": [
+            "暗闇",
+            "ゾンビ",
+            "毒",
+            "カッパ",
+            "石化",
+            "宣告",
+            "沈黙",
+            "バーサク",
+            "混乱",
+            "スリップ",
+            "睡眠",
+            "スロウ",
+            "ストップ",
+            "凍結"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47038",
+        "index": 100,
+        "index_hex": "0x64",
+        "name": "むげんとうぶ",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 128,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47046",
+        "index": 101,
+        "index_hex": "0x65",
+        "name": "かまいたち",
+        "scope": 126,
+        "element": [
+            "風"
+        ],
+        "attack_type": [
+            "ランダムターゲット",
+            "不明1",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 48,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47054",
+        "index": 102,
+        "index_hex": "0x66",
+        "name": "にっこうよく",
+        "scope": 62,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "ランダムターゲット",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "未使用1?",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 50,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47062",
+        "index": 103,
+        "index_hex": "0x67",
+        "name": "このはらんぶ",
+        "scope": 126,
+        "element": [],
+        "attack_type": [
+            "ランダムターゲット",
+            "不明1",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 50,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47070",
+        "index": 104,
+        "index_hex": "0x68",
+        "name": "しんりんよく",
+        "scope": 62,
+        "element": [],
+        "attack_type": [
+            "ランダムターゲット",
+            "リフレク反射不可",
+            "状態変化解除",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "暗闇",
+            "毒",
+            "石化",
+            "沈黙",
+            "混乱",
+            "スリップ",
+            "睡眠",
+            "スロウ",
+            "ストップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4707e",
+        "index": 105,
+        "index_hex": "0x69",
+        "name": "すなあらし",
+        "scope": 126,
+        "element": [
+            "風"
+        ],
+        "attack_type": [
+            "ランダムターゲット",
+            "不明1",
+            "リフレク反射不可"
+        ],
+        "mp": 0,
+        "effect_point": 45,
+        "message": 0,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4708c",
+        "index": 106,
+        "index_hex": "0x6a",
+        "name": "ありじごく",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "不明3"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4709a",
+        "index": 107,
+        "index_hex": "0x6b",
+        "name": "おにび",
+        "scope": 83,
+        "element": [
+            "炎"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 72,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x470a8",
+        "index": 108,
+        "index_hex": "0x6c",
+        "name": "ぼうれい",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 120,
+        "special": 255,
+        "status_effect": [
+            "混乱"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x470b6",
+        "index": 109,
+        "index_hex": "0x6d",
+        "name": "がけくずれ",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 65,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x470c4",
+        "index": 110,
+        "index_hex": "0x6e",
+        "name": "ソニックブーム",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中",
+            "割合ダメージ"
+        ],
+        "mp": 0,
+        "effect_point": 10,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "スリップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x470d2",
+        "index": 111,
+        "index_hex": "0x6f",
+        "name": "エルニーニョ",
+        "scope": 126,
+        "element": [
+            "水"
+        ],
+        "attack_type": [
+            "ランダムターゲット",
+            "不明1",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 61,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x470e0",
+        "index": 112,
+        "index_hex": "0x70",
+        "name": "プラズマ",
+        "scope": 83,
+        "element": [
+            "雷"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 70,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x470ee",
+        "index": 113,
+        "index_hex": "0x71",
+        "name": "おとしあな",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "不明3"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 100,
+        "special": 35,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x470fc",
+        "index": 114,
+        "index_hex": "0x72",
+        "name": "らくばん",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中",
+            "割合ダメージ"
+        ],
+        "mp": 0,
+        "effect_point": 12,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "スリップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4710a",
+        "index": 115,
+        "index_hex": "0x73",
+        "name": "スノーボール",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中",
+            "割合ダメージ"
+        ],
+        "mp": 0,
+        "effect_point": 8,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "スリップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47118",
+        "index": 116,
+        "index_hex": "0x74",
+        "name": "なだれ",
+        "scope": 126,
+        "element": [
+            "氷"
+        ],
+        "attack_type": [
+            "ランダムターゲット",
+            "不明1",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 55,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47126",
+        "index": 117,
+        "index_hex": "0x75",
+        "name": "コカトリス",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 0,
+        "effect_point": 50,
+        "message": 0,
+        "accuracy": 96,
+        "special": 255,
+        "status_effect": [
+            "石化"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47134",
+        "index": 118,
+        "index_hex": "0x76",
+        "name": "ウォンバット",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 88,
+        "message": 0,
+        "accuracy": 0,
+        "special": 37,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47142",
+        "index": 119,
+        "index_hex": "0x77",
+        "name": "ミーアキャット",
+        "scope": 62,
+        "element": [],
+        "attack_type": [
+            "ランダムターゲット",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "ヘイスト"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47150",
+        "index": 120,
+        "index_hex": "0x78",
+        "name": "バク",
+        "scope": 62,
+        "element": [],
+        "attack_type": [
+            "ランダムターゲット",
+            "リフレク反射不可",
+            "未使用1?",
+            "状態変化解除",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 23,
+        "status_effect": [
+            "暗闇",
+            "ゾンビ",
+            "毒",
+            "カッパ",
+            "石化",
+            "宣告",
+            "沈黙",
+            "バーサク",
+            "混乱",
+            "スリップ",
+            "睡眠",
+            "スロウ",
+            "ストップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4715e",
+        "index": 121,
+        "index_hex": "0x79",
+        "name": "うりんこ",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 53,
+        "message": 0,
+        "accuracy": 0,
+        "special": 37,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4716c",
+        "index": 122,
+        "index_hex": "0x7a",
+        "name": "あらいぐま",
+        "scope": 62,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "ランダムターゲット",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "未使用1?",
+            "状態変化解除",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 100,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "暗闇",
+            "ゾンビ",
+            "毒",
+            "石化",
+            "宣告",
+            "沈黙",
+            "バーサク",
+            "混乱",
+            "スリップ",
+            "睡眠",
+            "スロウ",
+            "ストップ",
+            "凍結"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4717a",
+        "index": 123,
+        "index_hex": "0x7b",
+        "name": "どくがえる",
+        "scope": 83,
+        "element": [
+            "毒"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 56,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "毒"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47188",
+        "index": 124,
+        "index_hex": "0x7c",
+        "name": "ゆきうさぎ",
+        "scope": 62,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "ランダムターゲット",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "未使用1?",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 60,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47196",
+        "index": 125,
+        "index_hex": "0x7d",
+        "name": "バイオブラスト",
+        "scope": 106,
+        "element": [
+            "毒"
+        ],
+        "attack_type": [
+            "不明1",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 20,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "毒"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x471a4",
+        "index": 126,
+        "index_hex": "0x7e",
+        "name": "サンビーム",
+        "scope": 106,
+        "element": [],
+        "attack_type": [
+            "不明1",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 0,
+        "effect_point": 42,
+        "message": 0,
+        "accuracy": 128,
+        "special": 255,
+        "status_effect": [
+            "暗闇"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x471b2",
+        "index": 127,
+        "index_hex": "0x7f",
+        "name": "チョコボラッシュ",
+        "scope": 126,
+        "element": [],
+        "attack_type": [
+            "ランダムターゲット",
+            "防御力・魔法防御力を無視",
+            "不明1",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 36,
+        "message": 0,
+        "accuracy": 0,
+        "special": 37,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x471c0",
+        "index": 128,
+        "index_hex": "0x80",
+        "name": "ダイビング・ボム",
+        "scope": 126,
+        "element": [],
+        "attack_type": [
+            "ランダムターゲット",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 130,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x471ce",
+        "index": 129,
+        "index_hex": "0x81",
+        "name": "セブンフラッシュ",
+        "scope": 126,
+        "element": [],
+        "attack_type": [
+            "ランダムターゲット",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 84,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x471dc",
+        "index": 130,
+        "index_hex": "0x82",
+        "name": "メガショック",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 128,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x471ea",
+        "index": 131,
+        "index_hex": "0x83",
+        "name": "ファイアビーム",
+        "scope": 67,
+        "element": [
+            "炎"
+        ],
+        "attack_type": [
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 60,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x471f8",
+        "index": 132,
+        "index_hex": "0x84",
+        "name": "サンダービーム",
+        "scope": 67,
+        "element": [
+            "雷"
+        ],
+        "attack_type": [
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 62,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47206",
+        "index": 133,
+        "index_hex": "0x85",
+        "name": "ブリザービーム",
+        "scope": 67,
+        "element": [
+            "氷"
+        ],
+        "attack_type": [
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 61,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47214",
+        "index": 134,
+        "index_hex": "0x86",
+        "name": "バイオブラスター",
+        "scope": 106,
+        "element": [
+            "毒"
+        ],
+        "attack_type": [
+            "不明1",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 60,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "毒",
+            "スリップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47222",
+        "index": 135,
+        "index_hex": "0x87",
+        "name": "ヒールフォース",
+        "scope": 3,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "未使用1?",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 50,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47230",
+        "index": 136,
+        "index_hex": "0x88",
+        "name": "コンフューザー",
+        "scope": 106,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 128,
+        "special": 255,
+        "status_effect": [
+            "混乱"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4723e",
+        "index": 137,
+        "index_hex": "0x89",
+        "name": "デジョネーター",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "不明3"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 120,
+        "special": 35,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4724c",
+        "index": 138,
+        "index_hex": "0x8a",
+        "name": "まどうミサイル",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 58,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "スリップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4725a",
+        "index": 139,
+        "index_hex": "0x8b",
+        "name": "しのせんこく",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "青魔法",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "宣告"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47268",
+        "index": 140,
+        "index_hex": "0x8c",
+        "name": "しのルーレット",
+        "scope": 192,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "青魔法",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 10,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47276",
+        "index": 141,
+        "index_hex": "0x8d",
+        "name": "だいかいしょう",
+        "scope": 110,
+        "element": [
+            "水"
+        ],
+        "attack_type": [
+            "不明1",
+            "リフレク反射不可",
+            "青魔法",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 30,
+        "effect_point": 50,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47284",
+        "index": 142,
+        "index_hex": "0x8e",
+        "name": "アクアブレス",
+        "scope": 106,
+        "element": [
+            "風",
+            "水"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "青魔法",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 22,
+        "effect_point": 71,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47292",
+        "index": 143,
+        "index_hex": "0x8f",
+        "name": "エアロガ",
+        "scope": 106,
+        "element": [
+            "風"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "青魔法",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 41,
+        "effect_point": 125,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x472a0",
+        "index": 144,
+        "index_hex": "0x90",
+        "name": "はりせんぼん",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "不明1",
+            "リフレク反射不可",
+            "青魔法",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 50,
+        "effect_point": 1,
+        "message": 0,
+        "accuracy": 0,
+        "special": 26,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x472ae",
+        "index": 145,
+        "index_hex": "0x91",
+        "name": "マイティガード",
+        "scope": 46,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "青魔法",
+            "必中"
+        ],
+        "mp": 80,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "シェル",
+            "プロテス"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x472bc",
+        "index": 146,
+        "index_hex": "0x92",
+        "name": "リベンジブラスト",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "不明1",
+            "リフレク反射不可",
+            "青魔法",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 31,
+        "effect_point": 1,
+        "message": 0,
+        "accuracy": 0,
+        "special": 61,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x472ca",
+        "index": 147,
+        "index_hex": "0x93",
+        "name": "ホワイトウィンド",
+        "scope": 46,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "防御力・魔法防御力を無視",
+            "不明1",
+            "リフレク反射不可",
+            "青魔法",
+            "未使用1?",
+            "必中"
+        ],
+        "mp": 45,
+        "effect_point": 1,
+        "message": 0,
+        "accuracy": 0,
+        "special": 27,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x472d8",
+        "index": 148,
+        "index_hex": "0x94",
+        "name": "レベル5デス",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "青魔法",
+            "レベル系魔法"
+        ],
+        "mp": 22,
+        "effect_point": 0,
+        "message": 3,
+        "accuracy": 5,
+        "special": 255,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x472e6",
+        "index": 149,
+        "index_hex": "0x95",
+        "name": "レベル4フレア",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "不明1",
+            "リフレク反射不可",
+            "青魔法",
+            "レベル系魔法"
+        ],
+        "mp": 42,
+        "effect_point": 66,
+        "message": 2,
+        "accuracy": 4,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x472f4",
+        "index": 150,
+        "index_hex": "0x96",
+        "name": "レベル3コンフュ",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "青魔法",
+            "レベル系魔法"
+        ],
+        "mp": 28,
+        "effect_point": 0,
+        "message": 3,
+        "accuracy": 3,
+        "special": 255,
+        "status_effect": [
+            "混乱"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47302",
+        "index": 151,
+        "index_hex": "0x97",
+        "name": "リフレク????",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "青魔法",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 3,
+        "accuracy": 0,
+        "special": 28,
+        "status_effect": [
+            "暗闇",
+            "沈黙",
+            "スロウ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47310",
+        "index": 152,
+        "index_hex": "0x98",
+        "name": "レベル?ホーリー",
+        "scope": 110,
+        "element": [
+            "聖"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "青魔法",
+            "レベル系魔法"
+        ],
+        "mp": 50,
+        "effect_point": 120,
+        "message": 2,
+        "accuracy": 0,
+        "special": 29,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4731e",
+        "index": 153,
+        "index_hex": "0x99",
+        "name": "ほすうダメージ",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "青魔法",
+            "必中"
+        ],
+        "mp": 1,
+        "effect_point": 32,
+        "message": 0,
+        "accuracy": 0,
+        "special": 30,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4732c",
+        "index": 154,
+        "index_hex": "0x9a",
+        "name": "フォースフィルド",
+        "scope": 4,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "青魔法",
+            "必中"
+        ],
+        "mp": 24,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 49,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4733a",
+        "index": 155,
+        "index_hex": "0x9b",
+        "name": "かいおんぱ",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "青魔法",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 68,
+        "effect_point": 0,
+        "message": 2,
+        "accuracy": 100,
+        "special": 31,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47348",
+        "index": 156,
+        "index_hex": "0x9c",
+        "name": "くさいいき",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "青魔法",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 32,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": [
+            "暗闇",
+            "毒",
+            "カッパ",
+            "沈黙",
+            "混乱",
+            "睡眠"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47356",
+        "index": 157,
+        "index_hex": "0x9d",
+        "name": "ゆうごう",
+        "scope": 3,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "青魔法",
+            "戦闘不能場合ランダムターゲット",
+            "使用者戦闘離脱・戦闘不能",
+            "未使用1?",
+            "状態変化解除",
+            "必中",
+            "割合ダメージ"
+        ],
+        "mp": 1,
+        "effect_point": 16,
+        "message": 0,
+        "accuracy": 0,
+        "special": 32,
+        "status_effect": [
+            "暗闇",
+            "ゾンビ",
+            "毒",
+            "石化",
+            "宣告",
+            "瀕死",
+            "沈黙",
+            "バーサク",
+            "混乱",
+            "スリップ",
+            "睡眠",
+            "スロウ",
+            "ストップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47364",
+        "index": 158,
+        "index_hex": "0x9e",
+        "name": "はもん",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "青魔法",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 66,
+        "effect_point": 0,
+        "message": 3,
+        "accuracy": 111,
+        "special": 33,
+        "status_effect": [
+            "暗闇",
+            "ゾンビ",
+            "毒",
+            "透明",
+            "カッパ",
+            "宣告",
+            "分身",
+            "沈黙",
+            "バーサク",
+            "混乱",
+            "スリップ",
+            "睡眠",
+            "リジェネ",
+            "スロウ",
+            "ヘイスト",
+            "ストップ",
+            "シェル",
+            "プロテス",
+            "リフレク",
+            "リレイズ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47372",
+        "index": 159,
+        "index_hex": "0x9f",
+        "name": "いしつぶて",
+        "scope": 99,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "青魔法",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 22,
+        "effect_point": 40,
+        "message": 2,
+        "accuracy": 75,
+        "special": 34,
+        "status_effect": [
+            "混乱"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47380",
+        "index": 160,
+        "index_hex": "0xa0",
+        "name": "クエーサー",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "青魔法",
+            "必中"
+        ],
+        "mp": 50,
+        "effect_point": 57,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4738e",
+        "index": 161,
+        "index_hex": "0xa1",
+        "name": "グランドトライン",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "青魔法",
+            "必中"
+        ],
+        "mp": 64,
+        "effect_point": 84,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4739c",
+        "index": 162,
+        "index_hex": "0xa2",
+        "name": "じばく",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "青魔法",
+            "戦闘不能場合ランダムターゲット",
+            "使用者戦闘離脱・戦闘不能",
+            "必中"
+        ],
+        "mp": 1,
+        "effect_point": 1,
+        "message": 0,
+        "accuracy": 0,
+        "special": 25,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x473aa",
+        "index": 163,
+        "index_hex": "0xa3",
+        "name": "カッパソング",
+        "scope": 107,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "状態変化反転"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 3,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": [
+            "カッパ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x473b8",
+        "index": 164,
+        "index_hex": "0xa4",
+        "name": "とうめい",
+        "scope": 2,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 69,
+        "status_effect": [
+            "暗闇",
+            "毒",
+            "カッパ",
+            "宣告",
+            "沈黙",
+            "混乱",
+            "スリップ",
+            "睡眠",
+            "ストップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x473c6",
+        "index": 165,
+        "index_hex": "0xa5",
+        "name": "どくぎり",
+        "scope": 107,
+        "element": [
+            "毒"
+        ],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 20,
+        "message": 0,
+        "accuracy": 80,
+        "special": 255,
+        "status_effect": [
+            "毒"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x473d4",
+        "index": 166,
+        "index_hex": "0xa6",
+        "name": "ガストスモーク",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "戦闘不能時に効果",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 3,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "ゾンビ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x473e2",
+        "index": 167,
+        "index_hex": "0xa7",
+        "name": "せんこうだん",
+        "scope": 106,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 80,
+        "special": 255,
+        "status_effect": [
+            "暗闇"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x473f0",
+        "index": 168,
+        "index_hex": "0xa8",
+        "name": "こもりうた",
+        "scope": 106,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 90,
+        "special": 255,
+        "status_effect": [
+            "睡眠"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x473fe",
+        "index": 169,
+        "index_hex": "0xa9",
+        "name": "さんせいう",
+        "scope": 106,
+        "element": [
+            "毒",
+            "水"
+        ],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "不明1",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 25,
+        "message": 0,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": [
+            "スリップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4740c",
+        "index": 170,
+        "index_hex": "0xaa",
+        "name": "こんらん",
+        "scope": 107,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 68,
+        "special": 255,
+        "status_effect": [
+            "混乱"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4741a",
+        "index": 171,
+        "index_hex": "0xab",
+        "name": "メガバーサク",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "バーサク"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47428",
+        "index": 172,
+        "index_hex": "0xac",
+        "name": "ちんもく",
+        "scope": 107,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 90,
+        "special": 255,
+        "status_effect": [
+            "沈黙"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47436",
+        "index": 173,
+        "index_hex": "0xad",
+        "name": "ネット",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": [
+            "ストップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47444",
+        "index": 174,
+        "index_hex": "0xae",
+        "name": "ねんえきネバネバ",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": [
+            "スロウ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47452",
+        "index": 175,
+        "index_hex": "0xaf",
+        "name": "デルタアタック",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "石化"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47460",
+        "index": 176,
+        "index_hex": "0xb0",
+        "name": "からみつき",
+        "scope": 107,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "スロウ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4746e",
+        "index": 177,
+        "index_hex": "0xb1",
+        "name": "ブラスター",
+        "scope": 107,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 70,
+        "special": 255,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4747c",
+        "index": 178,
+        "index_hex": "0xb2",
+        "name": "だいせんぷう",
+        "scope": 107,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "不明1",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "割合ダメージ"
+        ],
+        "mp": 20,
+        "effect_point": 15,
+        "message": 0,
+        "accuracy": 75,
+        "special": 255,
+        "status_effect": [
+            "瀕死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4748a",
+        "index": 179,
+        "index_hex": "0xb3",
+        "name": "ファイアーボール",
+        "scope": 107,
+        "element": [
+            "炎"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 50,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47498",
+        "index": 180,
+        "index_hex": "0xb4",
+        "name": "アトミックレイ",
+        "scope": 107,
+        "element": [
+            "炎"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 80,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x474a6",
+        "index": 181,
+        "index_hex": "0xb5",
+        "name": "まどうレーザー",
+        "scope": 67,
+        "element": [
+            "雷"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 20,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x474b4",
+        "index": 182,
+        "index_hex": "0xb6",
+        "name": "かくさんレーザー",
+        "scope": 107,
+        "element": [
+            "雷"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 62,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x474c2",
+        "index": 183,
+        "index_hex": "0xb7",
+        "name": "はどうほう",
+        "scope": 107,
+        "element": [
+            "雷"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 110,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x474d0",
+        "index": 184,
+        "index_hex": "0xb8",
+        "name": "1まんボルト",
+        "scope": 99,
+        "element": [
+            "雷"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 20,
+        "message": 0,
+        "accuracy": 150,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x474de",
+        "index": 185,
+        "index_hex": "0xb9",
+        "name": "100まんボルト",
+        "scope": 99,
+        "element": [
+            "雷"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 110,
+        "message": 0,
+        "accuracy": 130,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x474ec",
+        "index": 186,
+        "index_hex": "0xba",
+        "name": "ブリザード",
+        "scope": 107,
+        "element": [
+            "氷"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 25,
+        "message": 0,
+        "accuracy": 140,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x474fa",
+        "index": 187,
+        "index_hex": "0xbb",
+        "name": "ぜったいれいど",
+        "scope": 107,
+        "element": [
+            "氷"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 110,
+        "message": 0,
+        "accuracy": 140,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47508",
+        "index": 188,
+        "index_hex": "0xbc",
+        "name": "マグニチュード8",
+        "scope": 106,
+        "element": [
+            "地"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 100,
+        "message": 0,
+        "accuracy": 130,
+        "special": 37,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47516",
+        "index": 189,
+        "index_hex": "0xbd",
+        "name": "きゅうしゅう",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "不明2"
+        ],
+        "mp": 20,
+        "effect_point": 40,
+        "message": 0,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47524",
+        "index": 190,
+        "index_hex": "0xbe",
+        "name": "フラッシュレイン",
+        "scope": 107,
+        "element": [
+            "氷",
+            "水"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 60,
+        "message": 0,
+        "accuracy": 140,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47532",
+        "index": 191,
+        "index_hex": "0xbf",
+        "name": "まどうバリアー",
+        "scope": 3,
+        "element": [],
+        "attack_type": [
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "プロテス",
+            "リフレク"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47540",
+        "index": 192,
+        "index_hex": "0xc0",
+        "name": "こころないてんし",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 64,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4754e",
+        "index": 193,
+        "index_hex": "0xc1",
+        "name": "バリアチェンジ",
+        "scope": 18,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 38,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4755c",
+        "index": 194,
+        "index_hex": "0xc2",
+        "name": "とうそう",
+        "scope": 2,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 39,
+        "status_effect": [
+            "離脱"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4756a",
+        "index": 195,
+        "index_hex": "0xc3",
+        "name": "じゅうりょく50",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "状態変化解除",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47578",
+        "index": 196,
+        "index_hex": "0xc4",
+        "name": "マインドブラスト",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 110,
+        "special": 40,
+        "status_effect": [
+            "暗闇",
+            "ゾンビ",
+            "毒",
+            "カッパ",
+            "石化",
+            "宣告",
+            "沈黙",
+            "バーサク",
+            "混乱",
+            "スリップ",
+            "睡眠",
+            "スロウ",
+            "ストップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47586",
+        "index": 197,
+        "index_hex": "0xc5",
+        "name": "ノーザンクロス",
+        "scope": 110,
+        "element": [
+            "氷"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "魔封剣吸収可"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 3,
+        "accuracy": 90,
+        "special": 41,
+        "status_effect": [
+            "凍結"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47594",
+        "index": 198,
+        "index_hex": "0xc6",
+        "name": "フレアスター",
+        "scope": 107,
+        "element": [
+            "炎"
+        ],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "不明1",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 80,
+        "message": 0,
+        "accuracy": 0,
+        "special": 42,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x475a2",
+        "index": 199,
+        "index_hex": "0xc7",
+        "name": "あいのせんこく",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 2,
+        "accuracy": 0,
+        "special": 45,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x475b0",
+        "index": 200,
+        "index_hex": "0xc8",
+        "name": "ほかく",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "状態変化解除",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 46,
+        "status_effect": [
+            "スロウ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x475be",
+        "index": 201,
+        "index_hex": "0xc9",
+        "name": "じばてんかん",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 43,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x475cc",
+        "index": 202,
+        "index_hex": "0xca",
+        "name": "ターゲッティング",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 47,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x475da",
+        "index": 203,
+        "index_hex": "0xcb",
+        "name": "はないき",
+        "scope": 99,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 0,
+        "special": 56,
+        "status_effect": [
+            "離脱"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x475e8",
+        "index": 204,
+        "index_hex": "0xcc",
+        "name": "サザンクロス",
+        "scope": 107,
+        "element": [
+            "炎"
+        ],
+        "attack_type": [
+            "不明1",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 120,
+        "message": 0,
+        "accuracy": 120,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x475f6",
+        "index": 205,
+        "index_hex": "0xcd",
+        "name": "ランチャー",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "ランダムターゲット",
+            "防御力・魔法防御力を無視",
+            "不明1",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "割合ダメージ"
+        ],
+        "mp": 20,
+        "effect_point": 8,
+        "message": 0,
+        "accuracy": 100,
+        "special": 44,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47604",
+        "index": 206,
+        "index_hex": "0xce",
+        "name": "ゆうわく",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 2,
+        "accuracy": 80,
+        "special": 52,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47612",
+        "index": 207,
+        "index_hex": "0xcf",
+        "name": "フリジングダスト",
+        "scope": 67,
+        "element": [
+            "氷"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 3,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "凍結"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47620",
+        "index": 208,
+        "index_hex": "0xd0",
+        "name": "たこあし",
+        "scope": 106,
+        "element": [],
+        "attack_type": [
+            "物理攻撃",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 146,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4762e",
+        "index": 209,
+        "index_hex": "0xd1",
+        "name": "ハイパードライブ",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 118,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "スリップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4763c",
+        "index": 210,
+        "index_hex": "0xd2",
+        "name": "トライン",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "暗闇",
+            "沈黙"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4764a",
+        "index": 211,
+        "index_hex": "0xd3",
+        "name": "まかいのきてき",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 120,
+        "special": 59,
+        "status_effect": [
+            "暗闇",
+            "毒",
+            "カッパ",
+            "宣告",
+            "バーサク",
+            "混乱",
+            "スリップ",
+            "スロウ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47658",
+        "index": 212,
+        "index_hex": "0xd4",
+        "name": "グラビティーボム",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "ランダムターゲット",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "不明3",
+            "割合ダメージ"
+        ],
+        "mp": 20,
+        "effect_point": 8,
+        "message": 0,
+        "accuracy": 100,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47666",
+        "index": 213,
+        "index_hex": "0xd5",
+        "name": "すいこみ",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "ランダムターゲット",
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 2,
+        "accuracy": 0,
+        "special": 57,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47674",
+        "index": 214,
+        "index_hex": "0xd6",
+        "name": "ディスアスター",
+        "scope": 99,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 62,
+        "special": 255,
+        "status_effect": [
+            "暗闇",
+            "カッパ",
+            "宣告",
+            "沈黙",
+            "混乱"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47682",
+        "index": 215,
+        "index_hex": "0xd7",
+        "name": "メタルカッター",
+        "scope": 99,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 120,
+        "message": 0,
+        "accuracy": 120,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47690",
+        "index": 216,
+        "index_hex": "0xd8",
+        "name": "ボムベアラー",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4769e",
+        "index": 217,
+        "index_hex": "0xd9",
+        "name": "しょうかえき",
+        "scope": 99,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 30,
+        "message": 0,
+        "accuracy": 120,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x476ac",
+        "index": 218,
+        "index_hex": "0xda",
+        "name": "ヒューリー",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 58,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x476ba",
+        "index": 219,
+        "index_hex": "0xdb",
+        "name": "なげすてる",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 68,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x476c8",
+        "index": 220,
+        "index_hex": "0xdc",
+        "name": "クラウディヘヴン",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 2,
+        "accuracy": 0,
+        "special": 55,
+        "status_effect": [
+            "宣告"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x476d6",
+        "index": 221,
+        "index_hex": "0xdd",
+        "name": "ミサイル",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "割合ダメージ"
+        ],
+        "mp": 20,
+        "effect_point": 4,
+        "message": 0,
+        "accuracy": 126,
+        "special": 255,
+        "status_effect": [
+            "スリップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x476e4",
+        "index": 222,
+        "index_hex": "0xde",
+        "name": "ミッシング",
+        "scope": 110,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 220,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x476f2",
+        "index": 223,
+        "index_hex": "0xdf",
+        "name": "メテオ",
+        "scope": 107,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "不明1",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 60,
+        "message": 0,
+        "accuracy": 80,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47700",
+        "index": 224,
+        "index_hex": "0xe0",
+        "name": "リベンジャー",
+        "scope": 106,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "状態変化解除",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "透明",
+            "分身",
+            "リジェネ",
+            "ヘイスト",
+            "シェル",
+            "プロテス",
+            "リフレク",
+            "リレイズ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4770e",
+        "index": 225,
+        "index_hex": "0xe1",
+        "name": "ポルターガイスト",
+        "scope": 106,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 2,
+        "accuracy": 0,
+        "special": 62,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4771c",
+        "index": 226,
+        "index_hex": "0xe2",
+        "name": "きょうふのしせん",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 75,
+        "special": 255,
+        "status_effect": [
+            "石化"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4772a",
+        "index": 227,
+        "index_hex": "0xe3",
+        "name": "しょうげきは",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 25,
+        "message": 0,
+        "accuracy": 120,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47738",
+        "index": 228,
+        "index_hex": "0xe4",
+        "name": "かえん",
+        "scope": 99,
+        "element": [
+            "炎"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 20,
+        "effect_point": 68,
+        "message": 0,
+        "accuracy": 120,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47746",
+        "index": 229,
+        "index_hex": "0xe5",
+        "name": "ソウルアウト",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 0,
+        "message": 3,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "ゾンビ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47754",
+        "index": 230,
+        "index_hex": "0xe6",
+        "name": "れっぷうさつ",
+        "scope": 110,
+        "element": [
+            "風"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 15,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47762",
+        "index": 231,
+        "index_hex": "0xe7",
+        "name": "シャムシール",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット",
+            "必中",
+            "割合ダメージ"
+        ],
+        "mp": 20,
+        "effect_point": 8,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47770",
+        "index": 232,
+        "index_hex": "0xe8",
+        "name": "ヘールストーン",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中",
+            "割合ダメージ"
+        ],
+        "mp": 20,
+        "effect_point": 12,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4777e",
+        "index": 233,
+        "index_hex": "0xe9",
+        "name": "セイントビーム",
+        "scope": 110,
+        "element": [
+            "聖"
+        ],
+        "attack_type": [
+            "不明1",
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 28,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4778c",
+        "index": 234,
+        "index_hex": "0xea",
+        "name": "フンババブレス",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 0,
+        "special": 51,
+        "status_effect": [
+            "離脱"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4779a",
+        "index": 235,
+        "index_hex": "0xeb",
+        "name": "ライフシェイバー",
+        "scope": 67,
+        "element": [
+            "地"
+        ],
+        "attack_type": [
+            "通常回復アンデッドダメージ",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "不明2",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 84,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x477a8",
+        "index": 236,
+        "index_hex": "0xec",
+        "name": "ファイアウォール",
+        "scope": 67,
+        "element": [
+            "炎"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "魔封剣吸収可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 50,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x477b6",
+        "index": 237,
+        "index_hex": "0xed",
+        "name": "ランドスライド",
+        "scope": 110,
+        "element": [
+            "地"
+        ],
+        "attack_type": [
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 20,
+        "effect_point": 75,
+        "message": 0,
+        "accuracy": 0,
+        "special": 37,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x477c4",
+        "index": 238,
+        "index_hex": "0xee",
+        "name": "たたかう",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "物理攻撃",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x477d2",
+        "index": 239,
+        "index_hex": "0xef",
+        "name": "とくしゅ",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "物理攻撃",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x477e0",
+        "index": 240,
+        "index_hex": "0xf0",
+        "name": "ライオットソード",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 142,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x477ee",
+        "index": 241,
+        "index_hex": "0xf1",
+        "name": "ミラージュダイブ",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 139,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x477fc",
+        "index": 242,
+        "index_hex": "0xf2",
+        "name": "つばめがえし",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 140,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4780a",
+        "index": 243,
+        "index_hex": "0xf3",
+        "name": "シャドウファング",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 140,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "スリップ"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47818",
+        "index": 244,
+        "index_hex": "0xf4",
+        "name": "ロイヤルショック",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 143,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47826",
+        "index": 245,
+        "index_hex": "0xf5",
+        "name": "タイガーブレイク",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 140,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47834",
+        "index": 246,
+        "index_hex": "0xf6",
+        "name": "スピニングエッジ",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 143,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47842",
+        "index": 247,
+        "index_hex": "0xf7",
+        "name": "セバーソウル",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x47850",
+        "index": 248,
+        "index_hex": "0xf8",
+        "name": "スタープリズム",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "即死耐性で無効",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 1,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "即死"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x4785e",
+        "index": 249,
+        "index_hex": "0xf9",
+        "name": "ブラッディカード",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 147,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4786c",
+        "index": 250,
+        "index_hex": "0xfa",
+        "name": "モーグリらんぶ",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 150,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x4787a",
+        "index": 251,
+        "index_hex": "0xfb",
+        "name": "おしおきメテオ",
+        "scope": 67,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 146,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47888",
+        "index": 252,
+        "index_hex": "0xfc",
+        "name": "ハウンドタックル",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 55,
+        "message": 0,
+        "accuracy": 0,
+        "special": 37,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x47896",
+        "index": 253,
+        "index_hex": "0xfd",
+        "name": "ワイルドファング",
+        "scope": 83,
+        "element": [],
+        "attack_type": [
+            "防御力・魔法防御力を無視",
+            "別のデータからＭＰ消費",
+            "リフレク反射不可",
+            "戦闘不能場合ランダムターゲット",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 66,
+        "message": 0,
+        "accuracy": 0,
+        "special": 37,
+        "status_effect": []
+    },
+    {
+        "ff6_rom_address": "0x478a4",
+        "index": 254,
+        "index_hex": "0xfe",
+        "name": "ミシディアうさぎ",
+        "scope": 62,
+        "element": [],
+        "attack_type": [
+            "リフレク反射不可",
+            "未使用1?",
+            "状態変化解除",
+            "必中"
+        ],
+        "mp": 0,
+        "effect_point": 10,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": [
+            "暗闇",
+            "毒",
+            "睡眠"
+        ]
+    },
+    {
+        "ff6_rom_address": "0x478b2",
+        "index": 255,
+        "index_hex": "0xff",
+        "name": "みしようちゃんよ",
+        "scope": 0,
+        "element": [],
+        "attack_type": [],
+        "mp": 0,
+        "effect_point": 0,
+        "message": 0,
+        "accuracy": 0,
+        "special": 255,
+        "status_effect": []
+    }
+]

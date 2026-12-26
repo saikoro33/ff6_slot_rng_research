@@ -1,0 +1,17 @@
+# ROM
+*.[sS][fF][cC]
+*.[sS][mM][cC]
+*.[fF][iI][gG]
+*.[sS][wW][cC]
+*.[gG][dD]3
+*.[gG][dD]7
+*.[dD][xX]2
+*.[bB][sS][xX]
+*.[bB][sS]
+*.[sS][tT]
+*.[rR][oO][mM]
+
+# Python
+__pycache__/
+.venv/
+*.pyc
